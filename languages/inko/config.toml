@@ -1,0 +1,6 @@
+name = "Inko"
+grammar = "inko"
+path_suffixes = ["inko"]
+line_comments = ["# "]
+hard_tabs = false
+tab_size = 2
