@@ -1,10 +1,10 @@
 id = "inko"
-name = "Inko (dev)"
+name = "Inko"
 version = "0.0.1"
 schema_version = 1
-authors = ["TBD"]
+authors = ["Yorick Peterse <yorick@yorickpeterse.com>"]
 description = "Inko support."
-repository = "TBD"
+repository = "https://github.com/inko-lang/zed"
 
 [grammars.inko]
 repository = "https://github.com/inko-lang/tree-sitter-inko"
